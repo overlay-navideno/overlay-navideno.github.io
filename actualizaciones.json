@@ -1,9 +1,10 @@
 {
-  "ultima": "1.1.0",
-  "titulo": "Creator Kit: un solo panel para todos tus packs",
+  "ultima": "1.2.0",
+  "titulo": "Transiciones de escena, chat en pantalla y voz del chat",
   "cambios": [
-    "El panel de OBS ahora se llama Creator Kit: desde ahí descargas, abres, actualizas o quitas packs.",
-    "Tus conexiones (Twitch, Kick y OBS) se ponen una vez y sirven para todos los packs.",
-    "Cierra OBS y vuelve a pasar el instalador: el plugin ahora se llama Creator Kit."
+    "4 transiciones de escena navideñas: galletas de jengibre, trineo, regalo y ventisca. Se añaden a OBS desde Creator Kit.",
+    "Chat en pantalla, con la traducción debajo cuando alguien escribe en otro idioma.",
+    "Lectura del chat en voz alta con las voces de Windows: canjes de puntos o todos los mensajes.",
+    "Cierra OBS y vuelve a pasar el instalador para tenerlo todo."
   ]
 }
