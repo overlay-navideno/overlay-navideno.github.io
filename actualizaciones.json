@@ -1,9 +1,11 @@
 {
-  "ultima": "1.2.1",
-  "titulo": "El chat ahora es un panel que solo ves tú",
+  "ultima": "1.2.2",
+  "titulo": "La voz del chat se oye desde el principio",
   "cambios": [
-    "El chat ahora es un panel de OBS que solo ves tú. Aparece al volver a abrir OBS.",
-    "La voz del chat y la traducción ya no necesitan el chat en pantalla.",
+    "El panel de chat está siempre en el menú Paneles.",
     "Cierra OBS y vuelve a pasar el instalador para tenerlo."
-  ]
+  ],
+  "creator_kit": {
+    "ultima": "1.6.0"
+  }
 }
