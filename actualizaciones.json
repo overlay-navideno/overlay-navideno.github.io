@@ -1,10 +1,9 @@
 {
-  "ultima": "1.2.0",
-  "titulo": "Transiciones de escena, chat en pantalla y voz del chat",
+  "ultima": "1.2.1",
+  "titulo": "El chat ahora es un panel que solo ves tú",
   "cambios": [
-    "4 transiciones de escena navideñas: galletas de jengibre, trineo, regalo y ventisca. Se añaden a OBS desde Creator Kit.",
-    "Chat en pantalla, con la traducción debajo cuando alguien escribe en otro idioma.",
-    "Lectura del chat en voz alta con las voces de Windows: canjes de puntos o todos los mensajes.",
-    "Cierra OBS y vuelve a pasar el instalador para tenerlo todo."
+    "El chat ahora es un panel de OBS que solo ves tú. Aparece al volver a abrir OBS.",
+    "La voz del chat y la traducción ya no necesitan el chat en pantalla.",
+    "Cierra OBS y vuelve a pasar el instalador para tenerlo."
   ]
 }
